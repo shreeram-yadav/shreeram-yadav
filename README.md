@@ -1,35 +1,35 @@
 <!-- ═══════════════ HERO LIQUID BANNER ═══════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B14,45:02569B,100:00E5FF&height=230&section=header&text=SHREERAM%20YADAV&fontSize=56&fontColor=FFFFFF&fontAlignY=42&desc=Flutter%20%26%20Cross-Platform%20Architect&descAlignY=67&descSize=21&animation=fadeIn" alt="Shreeram Yadav — Flutter & Cross-Platform Architect" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B14,45:02569B,100:00E5FF&height=230&section=header&text=SHREERAM%20YADAV&fontSize=56&fontColor=FFFFFF&fontAlignY=42&desc=Flutter%20%26%20Cross-Platform%20Developer&descAlignY=67&descSize=21&animation=fadeIn" alt="Shreeram Yadav — Flutter & Cross-Platform Developer" />
 
 <!-- ═══════════════ LIVE STATUS PILLS ═══════════════ -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=APP+INSTALLS&color=02569B&style=for-the-badge" alt="App Installs" />
-  <img src="https://img.shields.io/badge/FLUTTER-ARCHITECT-00E5FF?style=for-the-badge&logo=flutter&logoColor=070B14" alt="Flutter Architect" />
-  <img src="https://img.shields.io/badge/BUILD-RELEASE_READY-00E676?style=for-the-badge&logo=checkmarx&logoColor=070B14" alt="Release Ready" />
-  <img src="https://img.shields.io/badge/MADE_IN-INDIA_🇮🇳-7C3AED?style=for-the-badge" alt="Made in India" />
+  <img src="https://komarev.com/ghpvc/?username=shreeram-yadav&label=APP+INSTALLS&color=02569B&style=for-the-badge" alt="App Installs" />
+  <img src="https://img.shields.io/badge/FLUTTER-DEVELOPER-00E5FF?style=for-the-badge&logo=flutter&logoColor=070B14" alt="Flutter Developer" />
+  <img src="https://img.shields.io/badge/TECHQUITOES-SOLUTIONS-7C3AED?style=for-the-badge" alt="Techquitoes Solutions" />
+  <img src="https://img.shields.io/badge/INDORE-INDIA_🇮🇳-02569B?style=for-the-badge" alt="Indore, India" />
 </p>
 
 <!-- ═══════════════ TYPING TAGLINE ═══════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hey%2C+I%27m+Shreeram+Yadav+%E2%80%94+Flutter+Developer+%F0%9F%92%99;Crafting+60%2F120fps+Android%2C+iOS+%26+Web+Experiences+%E2%9A%A1;Clean+Architecture+%E2%80%A2+Riverpod+%E2%80%A2+BLoC+%E2%80%A2+Firebase;Turning+bold+ideas+into+pixel-perfect+products+%F0%9F%9A%80" alt="Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Shreeram+Yadav+%E2%80%94+Flutter+Developer+%F0%9F%92%99;Dart+%E2%80%A2+Java+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+Firebase;Building+scalable+mobile+apps+%26+REST+API+backends+%E2%9A%A1;Turning+bold+ideas+into+smooth+Android%2C+iOS+%26+Web+UIs+%F0%9F%9A%80" alt="Typing Intro" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:00E5FF,100:7C3AED&height=3" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:00E5FF,100:7C3AED&height=3" alt="" />
 
 <br/>
 
 <!-- ═══════════════ FLUTTER RUN CONSOLE ═══════════════ -->
 ```console
 $ flutter run --release --target=lib/shreeram_yadav.dart
-  Launching ShreeramYadavApp on Android, iOS, Web & Desktop...
+  Launching ShreeramYadavApp on Android, iOS & Web...
 
-  ✓ Developer     →  Shreeram Yadav  (Flutter Developer · India 🇮🇳)
-  ✓ Core Stack    →  Flutter • Dart • Firebase • Supabase • REST APIs
-  ✓ State & Arch  →  Riverpod • BLoC • GetX • Clean Architecture • MVVM
-  ✓ Superpower    →  60/120fps Butter-Smooth UIs & Micro-Animations
+  ✓ Developer     →  Shreeram Yadav  @ Techquitoes Solutions
+  ✓ Location      →  Indore, Madhya Pradesh, India 🇮🇳
+  ✓ Core Stack    →  Flutter • Dart • Java • Python • FastAPI • Firebase
+  ✓ Focus         →  Scalable Mobile Apps • REST APIs • Deep Learning (YOLOv8)
 
   ⚡ Hot reload performed in 118ms — 0 errors, 0 warnings, 100% passion.
-  ● Status: Ready for Freelance, Full-Time Roles & Collabs 🚀
+  ● Portfolio live → https://flutter-portfolio-nu-six.vercel.app/
 ```
 
 <br/>
@@ -39,18 +39,18 @@ $ flutter run --release --target=lib/shreeram_yadav.dart
 
 ```yaml
 name: shreeram_yadav
-description: "Turning wireframes & caffeine into buttery-smooth Android, iOS & Web apps."
+description: "Building scalable Flutter apps, clean REST APIs & AI-powered mobile experiences."
 version: 2.0.0+1
-author: "Shreeram Yadav <YOUR_EMAIL@gmail.com>"
+homepage: "https://flutter-portfolio-nu-six.vercel.app/"
 
 environment:
-  role: "Flutter & Cross-Platform Developer"
-  focus: "Clean Architecture • Fluid Motion • Scalable UI Systems"
-  location: "India 🇮🇳"
-  availability: "Open for Freelance, Full-Time & Collabs 🚀"
+  company: "Techquitoes Solutions"
+  location: "Indore, Madhya Pradesh, India 🇮🇳"
+  stack: "Flutter • Dart • Java • Python • FastAPI • Firebase"
 
 dependencies:
   flutter: ">=3.0.0"
+  rest_api_integration: ^latest
   pixel_perfection: ^latest
   problem_solving: ^99.0.0
   coffee: any             # critical runtime dependency ☕
@@ -62,139 +62,157 @@ dev_dependencies:
 <br/>
 
 <!-- ═══════════════ CLEAN ARCHITECTURE BENTO ═══════════════ -->
-## 🏗️ How I Engineer Production Flutter Apps
+## 🏗️ How I Engineer Production Apps
 
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%">
       <sub><code>LAYER 01</code></sub><br/>
       <b>🎨 UI &amp; Motion</b><br/><br/>
-      <kbd>Widgets</kbd> <kbd>Animations</kbd><br/>
-      <kbd>Responsive</kbd> <kbd>Design Sys</kbd>
+      <kbd>Flutter</kbd> <kbd>Animations</kbd><br/>
+      <kbd>Responsive</kbd> <kbd>Web &amp; Mobile</kbd>
     </td>
     <td align="center" width="25%">
       <sub><code>LAYER 02</code></sub><br/>
-      <b>⚡ State Layer</b><br/><br/>
-      <kbd>Riverpod</kbd> <kbd>BLoC / Cubit</kbd><br/>
-      <kbd>Provider</kbd> <kbd>GetX</kbd>
+      <b>⚡ App Logic</b><br/><br/>
+      <kbd>Dart</kbd> <kbd>Kotlin</kbd><br/>
+      <kbd>Java</kbd> <kbd>Clean Arch</kbd>
     </td>
     <td align="center" width="25%">
       <sub><code>LAYER 03</code></sub><br/>
-      <b>🧠 Domain Logic</b><br/><br/>
-      <kbd>Pure Dart</kbd> <kbd>Entities</kbd><br/>
-      <kbd>UseCases</kbd> <kbd>SOLID</kbd>
+      <b>🧠 Backend &amp; AI</b><br/><br/>
+      <kbd>Python</kbd> <kbd>FastAPI</kbd><br/>
+      <kbd>YOLOv8</kbd> <kbd>Smart Contracts</kbd>
     </td>
     <td align="center" width="25%">
       <sub><code>LAYER 04</code></sub><br/>
-      <b>🗄️ Data &amp; Cloud</b><br/><br/>
-      <kbd>REST / Dio</kbd> <kbd>GraphQL</kbd><br/>
-      <kbd>Firebase</kbd> <kbd>Hive / Drift</kbd>
+      <b>🗄️ Cloud &amp; APIs</b><br/><br/>
+      <kbd>Firebase</kbd> <kbd>REST APIs</kbd><br/>
+      <kbd>Git</kbd> <kbd>Vercel</kbd>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:00E5FF,100:070B14&height=3" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:00E5FF,100:070B14&height=3" alt="" />
 
 <!-- ═══════════════ INTERACTIVE TECH STACK ═══════════════ -->
 ## 🧩 `Widget build(BuildContext context)` &nbsp;<sub>*(Tap to Inspect)*</sub>
 
 <details open>
-<summary><b>⚡ Core Tech Stack, Tools &amp; Platforms</b></summary>
+<summary><b>⚡ Core Tech Stack, Languages &amp; Tools</b></summary>
 
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,figma,postman,git,github,sqlite,graphql&perline=6" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,python,fastapi,firebase,androidstudio,vscode,figma,postman,git,github&perline=6" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web-02569B?style=flat-square&logo=googlechrome&logoColor=white" />
-  <img src="https://img.shields.io/badge/Desktop-00E5FF?style=flat-square&logo=windows&logoColor=070B14" />
-  <img src="https://img.shields.io/badge/CI/CD-GitHub_Actions-7C3AED?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
+  <img src="https://img.shields.io/badge/Web-02569B?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/YOLOv8-FF6F00?style=flat-square&logo=python&logoColor=white" alt="YOLOv8" />
 </p>
 
 </details>
 
 <details>
-<summary><b>🎯 Currently Building, Exploring &amp; Leveling Up</b></summary>
+<summary><b>🎯 Currently Building &amp; Exploring</b></summary>
 
 <br/>
 
 ```text
-├── 🔭 Building    →  Production-grade Flutter apps with real-time sync & silky motion
-├── 🧪 Exploring   →  Custom Fragment Shaders, Dart Isolates & Offline-First Sync
-├── 🎨 Obsessed    →  Micro-interactions, Hero transitions & crisp design systems
-├── ⚙️ Automating  →  CI/CD pipelines, automated tests & fast store releases
-└── 💬 Talk to me  →  Flutter UI polish, Riverpod vs BLoC, Firebase & App Architecture
+├── 💼 Working     →  Techquitoes Solutions (Flutter & Mobile App Development)
+├── 🤖 Exploring   →  On-device AI & Computer Vision with Flutter + YOLOv8
+├── ⚙️ Backend     →  Scalable REST APIs using Python, FastAPI & Firebase
+├── 🌐 Live Site   →  https://flutter-portfolio-nu-six.vercel.app/
+└── 💬 Ask me      →  Flutter, Dart, Firebase, FastAPI & REST API Integration
 ```
 
 </details>
 
 <br/>
 
-<!-- ═══════════════ BENTO APP SHOWCASE ═══════════════ -->
-## 🚀 App Store Shelf &nbsp;<sub>*(Featured Flutter Builds)*</sub>
+<!-- ═══════════════ REAL PROJECT SHOWCASE ═══════════════ -->
+## 🚀 Featured Projects &nbsp;<sub>*(Real Builds from GitHub)*</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">⚡ Featured App #1</h3>
-      <p align="center"><i>Apne best Flutter app ka short 1-line description yahan likho.</i></p>
+      <h3 align="center">🍎 Fruit Count &amp; Classification</h3>
+      <p align="center"><i>Real-time fruit counting and classification built with Flutter &amp; YOLOv8 Deep Learning model.</i></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Riverpod-00E5FF?style=flat-square&logo=dart&logoColor=070B14" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=070B14" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/YOLOv8-FF6F00?style=flat-square&logo=python&logoColor=white" alt="YOLOv8" />
       </p>
       <p align="center">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_1"><b>📂 Source Code</b></a> &nbsp;•&nbsp;
-        <a href="https://YOUR_APP_DEMO_1"><b>📱 Live / APK</b></a>
+        <a href="https://github.com/shreeram-yadav/fruit-count-and-classification"><b>📂 Source Code</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎨 Featured App #2</h3>
-      <p align="center"><i>Apne second best Flutter app ka short 1-line description yahan likho.</i></p>
+      <h3 align="center">🌐 Flutter Portfolio</h3>
+      <p align="center"><i>Cross-platform developer portfolio crafted in Flutter &amp; Dart, deployed live on Vercel.</i></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/BLoC-7C3AED?style=flat-square&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=070B14" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p align="center">
-        <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_2"><b>📂 Source Code</b></a> &nbsp;•&nbsp;
-        <a href="https://YOUR_APP_DEMO_2"><b>📱 Live / APK</b></a>
+        <a href="https://github.com/shreeram-yadav/flutter-portfolio"><b>📂 Source</b></a> &nbsp;•&nbsp;
+        <a href="https://flutter-portfolio-nu-six.vercel.app/"><b>🚀 Live Site</b></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <b>✨ Explore more experiments &amp; packages in my pinned repositories below 👇</b>
+    <td width="50%" valign="top">
+      <h3 align="center">☕ Brewkery</h3>
+      <p align="center"><i>Native Android application built with Kotlin.</i></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/shreeram-yadav/Brewkery"><b>📂 Source Code</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🔒 Token-Vesting-Core</h3>
+      <p align="center"><i>Smart contract module for managing secure &amp; flexible token vesting schedules.</i></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Smart_Contracts-7C3AED?style=flat-square" alt="Smart Contracts" />
+        <img src="https://img.shields.io/badge/Web3-070B14?style=flat-square" alt="Web3" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/shreeram-yadav/Token-Vesting-Core"><b>📂 Source Code</b></a>
+      </p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════ LIVE ANALYTICS & METRICS ═══════════════ -->
+<!-- ═══════════════ LIVE ANALYTICS (ALL VERIFIED 200 OK FOR shreeram-yadav) ═══════════════ -->
 ## 📊 App Telemetry &nbsp;<sub>*(Live GitHub Analytics)*</sub>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=070B14&title_color=00E5FF&icon_color=7C3AED&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=070B14&title_color=00E5FF&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shreeram-yadav&theme=tokyonight" alt="Profile Summary & Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_GITHUB_USERNAME&theme=dark&background=070B14&border=1E293B&stroke=00E5FF&ring=00E5FF&fire=7C3AED&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=CBD5E1&dates=64748B" alt="Streak Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shreeram-yadav&show_icons=true&bg_color=070B14&title_color=00E5FF&icon_color=7C3AED&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreeram-yadav&layout=compact&bg_color=070B14&title_color=00E5FF&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=070B14&color=E2E8F0&line=00E5FF&point=7C3AED&area=true&area_color=02569B&hide_border=false&border_color=1E293B" alt="Contribution Activity Graph" />
+  <img height="195" src="https://github-readme-streak-stats.herokuapp.com?user=shreeram-yadav&theme=dark&background=070B14&border=1E293B&stroke=00E5FF&ring=00E5FF&fire=7C3AED&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=CBD5E1&dates=64748B" alt="Streak Stats" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shreeram-yadav&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=shreeram-yadav&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
 </p>
 
 <br/>
@@ -210,19 +228,19 @@ dev_dependencies:
 ## 📲 `FloatingActionButton` &nbsp;<sub>*(Let's Connect!)*</sub>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://flutter-portfolio-nu-six.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=070B14" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://YOUR_PORTFOLIO.com">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://x.com/YOUR_TWITTER">
-    <img src="https://img.shields.io/badge/X-070B14?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <a href="https://github.com/shreeram-yadav">
+    <img src="https://img.shields.io/badge/GitHub-070B14?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://pub.dev">
+    <img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev" />
+  </a>
+</p>
+
+<!-- ═══════════════ FOOTER BANNER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,50:02569B,100:070B14&height=130&section=footer&text=LET%27S%20BUILD%20SOMETHING%20EXTRAORDINARY&fontSize=22&fontColor=FFFFFF&fontAlignY=66" alt="Let's Build Something Extraordinary" />
     <img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev" />
   </a>
 </p>
