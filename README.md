@@ -61,6 +61,15 @@ dev_dependencies:
 
 <br/>
 
+## 🐍 Contribution Grid Snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreeram-yadav/shreeram-yadav/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreeram-yadav/shreeram-yadav/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/shreeram-yadav/shreeram-yadav/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 <!-- ═══════════════ CLEAN ARCHITECTURE BENTO ═══════════════ -->
 ## 🏗️ How I Engineer Production Apps
 
