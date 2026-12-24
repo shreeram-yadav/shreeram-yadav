@@ -1,15 +1,5 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════════════╗
-  ║   SHREERAM YADAV — FLUTTER DEVELOPER PROFILE README                  ║
-  ║   Replace YOUR_GITHUB_USERNAME, YOUR_EMAIL, YOUR_LINKEDIN, etc.      ║
-  ║   (Just press Ctrl+H in GitHub editor to Replace All!)               ║
-  ╚══════════════════════════════════════════════════════════════════════╝
--->
-
-<!-- ═══════════════ CUSTOM 3D HERO BANNER ═══════════════ -->
-<p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Shreeram Yadav — Flutter & Cross-Platform Architect" />
-</p>
+<!-- ═══════════════ HERO LIQUID BANNER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B14,45:02569B,100:00E5FF&height=230&section=header&text=SHREERAM%20YADAV&fontSize=56&fontColor=FFFFFF&fontAlignY=42&desc=Flutter%20%26%20Cross-Platform%20Architect&descAlignY=67&descSize=21&animation=fadeIn" alt="Shreeram Yadav — Flutter & Cross-Platform Architect" />
 
 <!-- ═══════════════ LIVE STATUS PILLS ═══════════════ -->
 <p align="center">
@@ -21,19 +11,26 @@
 
 <!-- ═══════════════ TYPING TAGLINE ═══════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Shreeram+Yadav+%E2%80%94+Flutter+Developer+%F0%9F%92%99;Crafting+60%2F120fps+Android%2C+iOS+%26+Web+Experiences+%E2%9A%A1;Clean+Architecture+%E2%80%A2+Riverpod+%E2%80%A2+BLoC+%E2%80%A2+Firebase;Turning+bold+ideas+into+pixel-perfect+products+%F0%9F%9A%80" alt="Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hey%2C+I%27m+Shreeram+Yadav+%E2%80%94+Flutter+Developer+%F0%9F%92%99;Crafting+60%2F120fps+Android%2C+iOS+%26+Web+Experiences+%E2%9A%A1;Clean+Architecture+%E2%80%A2+Riverpod+%E2%80%A2+BLoC+%E2%80%A2+Firebase;Turning+bold+ideas+into+pixel-perfect+products+%F0%9F%9A%80" alt="Typing Intro" />
 </p>
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:00E5FF,100:7C3AED&height=3" />
 
 <br/>
 
-<!-- ═══════════════ ANIMATED FLUTTER RUN CONSOLE ═══════════════ -->
-<p align="center">
-  <img src="./assets/flutter-terminal.svg" width="96%" alt="Shreeram Yadav Flutter Terminal" />
-</p>
+<!-- ═══════════════ FLUTTER RUN CONSOLE ═══════════════ -->
+```console
+$ flutter run --release --target=lib/shreeram_yadav.dart
+  Launching ShreeramYadavApp on Android, iOS, Web & Desktop...
+
+  ✓ Developer     →  Shreeram Yadav  (Flutter Developer · India 🇮🇳)
+  ✓ Core Stack    →  Flutter • Dart • Firebase • Supabase • REST APIs
+  ✓ State & Arch  →  Riverpod • BLoC • GetX • Clean Architecture • MVVM
+  ✓ Superpower    →  60/120fps Butter-Smooth UIs & Micro-Animations
+
+  ⚡ Hot reload performed in 118ms — 0 errors, 0 warnings, 100% passion.
+  ● Status: Ready for Freelance, Full-Time Roles & Collabs 🚀
+```
 
 <br/>
 
@@ -64,22 +61,47 @@ dev_dependencies:
 
 <br/>
 
-<!-- ═══════════════ ANIMATED CLEAN ARCHITECTURE CARD ═══════════════ -->
-<p align="center">
-  <img src="./assets/architecture-card.svg" width="96%" alt="Flutter Clean Architecture Blueprint" />
-</p>
+<!-- ═══════════════ CLEAN ARCHITECTURE BENTO ═══════════════ -->
+## 🏗️ How I Engineer Production Flutter Apps
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <sub><code>LAYER 01</code></sub><br/>
+      <b>🎨 UI &amp; Motion</b><br/><br/>
+      <kbd>Widgets</kbd> <kbd>Animations</kbd><br/>
+      <kbd>Responsive</kbd> <kbd>Design Sys</kbd>
+    </td>
+    <td align="center" width="25%">
+      <sub><code>LAYER 02</code></sub><br/>
+      <b>⚡ State Layer</b><br/><br/>
+      <kbd>Riverpod</kbd> <kbd>BLoC / Cubit</kbd><br/>
+      <kbd>Provider</kbd> <kbd>GetX</kbd>
+    </td>
+    <td align="center" width="25%">
+      <sub><code>LAYER 03</code></sub><br/>
+      <b>🧠 Domain Logic</b><br/><br/>
+      <kbd>Pure Dart</kbd> <kbd>Entities</kbd><br/>
+      <kbd>UseCases</kbd> <kbd>SOLID</kbd>
+    </td>
+    <td align="center" width="25%">
+      <sub><code>LAYER 04</code></sub><br/>
+      <b>🗄️ Data &amp; Cloud</b><br/><br/>
+      <kbd>REST / Dio</kbd> <kbd>GraphQL</kbd><br/>
+      <kbd>Firebase</kbd> <kbd>Hive / Drift</kbd>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:00E5FF,100:070B14&height=3" />
 
 <!-- ═══════════════ INTERACTIVE TECH STACK ═══════════════ -->
 ## 🧩 `Widget build(BuildContext context)` &nbsp;<sub>*(Tap to Inspect)*</sub>
 
 <details open>
-<summary><b>⚡ Core Tech Stack, Tools &amp; Flutter Ecosystem</b></summary>
+<summary><b>⚡ Core Tech Stack, Tools &amp; Platforms</b></summary>
 
 <br/>
 
@@ -87,38 +109,12 @@ dev_dependencies:
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,androidstudio,vscode,figma,postman,git,github,sqlite,graphql&perline=6" alt="Tech Stack Icons" />
 </p>
 
-<br/>
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <b>🧠 State Management</b><br/><br/>
-      <kbd>Riverpod</kbd> <kbd>BLoC / Cubit</kbd><br/>
-      <kbd>Provider</kbd> <kbd>GetX</kbd>
-    </td>
-    <td align="center" width="25%">
-      <b>🏗️ Architecture</b><br/><br/>
-      <kbd>Clean Arch</kbd> <kbd>MVVM</kbd><br/>
-      <kbd>Feature-First</kbd> <kbd>SOLID</kbd>
-    </td>
-    <td align="center" width="25%">
-      <b>🗄️ Data &amp; APIs</b><br/><br/>
-      <kbd>REST / Dio</kbd> <kbd>GraphQL</kbd><br/>
-      <kbd>Hive</kbd> <kbd>Drift</kbd> <kbd>SQLite</kbd>
-    </td>
-    <td align="center" width="25%">
-      <b>🚢 DevOps &amp; Ship</b><br/><br/>
-      <kbd>GitHub Actions</kbd><br/>
-      <kbd>Crashlytics</kbd> <kbd>Play/App Store</kbd>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/Web-02569B?style=flat-square&logo=googlechrome&logoColor=white" />
   <img src="https://img.shields.io/badge/Desktop-00E5FF?style=flat-square&logo=windows&logoColor=070B14" />
+  <img src="https://img.shields.io/badge/CI/CD-GitHub_Actions-7C3AED?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
 
 </details>
@@ -140,10 +136,6 @@ dev_dependencies:
 
 <br/>
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="" />
-</p>
-
 <!-- ═══════════════ BENTO APP SHOWCASE ═══════════════ -->
 ## 🚀 App Store Shelf &nbsp;<sub>*(Featured Flutter Builds)*</sub>
 
@@ -151,7 +143,7 @@ dev_dependencies:
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">⚡ Featured App #1</h3>
-      <p align="center"><i>Replace with a punchy 1-line description of your best Flutter app &amp; the problem it solves.</i></p>
+      <p align="center"><i>Apne best Flutter app ka short 1-line description yahan likho.</i></p>
       <p align="center">
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Riverpod-00E5FF?style=flat-square&logo=dart&logoColor=070B14" />
@@ -164,7 +156,7 @@ dev_dependencies:
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🎨 Featured App #2</h3>
-      <p align="center"><i>Replace with another standout build — highlight animations, API integration, or dark mode UI.</i></p>
+      <p align="center"><i>Apne second best Flutter app ka short 1-line description yahan likho.</i></p>
       <p align="center">
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/BLoC-7C3AED?style=flat-square&logo=dart&logoColor=white" />
@@ -207,19 +199,6 @@ dev_dependencies:
 
 <br/>
 
-<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
-## 🐍 Contribution Grid Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<br/>
-
 <!-- ═══════════════ DAILY QUOTE ═══════════════ -->
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Developer Quote" />
@@ -248,9 +227,5 @@ dev_dependencies:
   </a>
 </p>
 
-<br/>
-
-<!-- ═══════════════ CUSTOM AURORA FOOTER BANNER ═══════════════ -->
-<p align="center">
-  <img src="./assets/footer.png" width="100%" alt="Let's Build Something Extraordinary — Shreeram Yadav" />
-</p>
+<!-- ═══════════════ FOOTER BANNER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,50:02569B,100:070B14&height=130&section=footer&text=LET%27S%20BUILD%20SOMETHING%20EXTRAORDINARY&fontSize=22&fontColor=FFFFFF&fontAlignY=66" alt="Let's Build Something Extraordinary" />
